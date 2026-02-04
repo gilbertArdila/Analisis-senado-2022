@@ -1,0 +1,2754 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "votacioenssenado_2022": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votacioenssenado 2022": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "votacioenssenado2022": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.nomdepto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "nomdepto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "nomdepto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.nommunicipio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "nommunicipio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nommunicipio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Municipio": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.nom_circunscripcion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "nom_circunscripcion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nom circunscripcion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nom_circunscripcion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.cod_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "cod_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "cod partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.nom_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "nom_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nom partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nom_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Partidos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.cod_candidato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "cod_candidato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cod candidato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_candidato": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.nom_candidato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "nom_candidato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nom candidato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nom_candidato": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Candidato": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.voto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "voto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "votacioenssenado_2022.votos_nulos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_nulos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos nulos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_nulos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Nulos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_no_marcados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_no_marcados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos no marcados": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_no_marcados": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "voto number marcado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "No marcados": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_blanco": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_blanco"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos blanco": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_blanco": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Blanco": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_validos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_validos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos validos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_validos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Votos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Validos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_candidato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_candidato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos candidato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_candidato": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Votos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_exterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_exterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos exterior": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_exterior": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "voto facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "voto façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "voto outside": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "voto surface": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "voto shell": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "voto appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "voto mien": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "voto aura": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "Exterior": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.total_votos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Total_votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total votos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Total_votos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "aggregate voto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall voto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Total votos partido": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Total": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.ranking_candidatos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Ranking_candidatos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking candidatos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ranking_candidatos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_nacional": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_nacional"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos nacional": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_nacional": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Nacional": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.porcentaje_votos_departamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Porcentaje_votos_departamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje votos departamento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Porcentaje_votos_departamento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "peso votos depto": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.porcentaje_votos_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Porcentaje_votos_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje votos partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Porcentaje_votos_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.porcentaje_votos_exterior": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Porcentaje_votos_exterior"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje votos exterior": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Porcentaje_votos_exterior": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "porcentaje voto facade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "porcentaje voto façade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "porcentaje voto outside": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "porcentaje voto surface": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "porcentaje voto shell": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "porcentaje voto appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.458
+			          }
+			        },
+			        {
+			          "porcentaje voto mien": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.458
+			          }
+			        },
+			        {
+			          "porcentaje voto aura": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.458
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.porcentaje_votos_válidos_sobre_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Porcentaje_votos_válidos_sobre_total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje votos válidos sobre total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Porcentaje_votos_válidos_sobre_total": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "porcentaje voto válido sobre aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "porcentaje voto válido sobre overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.757
+			          }
+			        },
+			        {
+			          "Porcentaje votos válidos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_departamento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Departamento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim departamento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Departamento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_departamento.nomdepto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Departamento",
+			          "ConceptualProperty": "nomdepto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nomdepto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "state or province": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "Departamento": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "dim_departamento.latitud": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Departamento",
+			          "ConceptualProperty": "Latitud"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "latitud": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_departamento.longitud": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Departamento",
+			          "ConceptualProperty": "Longitud"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "longitud": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.numero_candidatos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Numero_candidatos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "numero candidatos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Numero_candidatos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Número candidatos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.numero_partidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Numero_partidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "numero partidos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Numero_partidos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Número partidos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Total votos por lista": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.ranking_partidos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Ranking_partidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking partidos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ranking_partidos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.porcentaje_votos_candidato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Porcentaje_votos_candidato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "porcentaje votos candidato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Porcentaje_votos_candidato": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_promedio_por_candidato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_promedio_por_candidato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos promedio por candidato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_promedio_por_candidato": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Votos promedio candidato": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.departamentos_con_presencia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Departamentos_con_presencia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "departamentos con presencia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Departamentos_con_presencia": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_Partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_partido.cod_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Partido",
+			          "ConceptualProperty": "cod_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cod partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cod_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_partido.nom_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_Partido",
+			          "ConceptualProperty": "nom_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nom partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nom_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Partido": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.participacion_nacional_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Participacion_nacional_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "participacion nacional partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Participacion_nacional_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Participación nacional por partido (%)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.departamentos_con_presencia_candidato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Departamentos_con_presencia_candidato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "departamentos con presencia candidato": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Departamentos_con_presencia_candidato": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_exterior_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_exterior_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos exterior partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_exterior_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022.votos_promedio_partido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "votacioenssenado2022",
+			          "ConceptualProperty": "Votos_promedio_partido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos promedio partido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Votos_promedio_partido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "votacioenssenado_2022_has_dim_departamento": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "dim_departamento": {
+			          "Target": {
+			            "Entity": "dim_departamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "dim_departamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_dim_departamentos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_departamento"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_departamentos_have_votacioenssenado_2022"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_promedio_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_promedio_partido": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_promedio_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_promedio_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_promedio_partido"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_exterior_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_exterior_partido": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_exterior_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_exterior_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_exterior_partido"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_departamentos_con_presencia_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.departamentos_con_presencia_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.departamentos_con_presencia_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.departamentos_con_presencia_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_departamentos_con_presencia_candidato"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_participacion_nacional_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.participacion_nacional_partido": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.participacion_nacional_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.participacion_nacional_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_participacion_nacional_partido"
+			        }
+			      ]
+			    },
+			    "dim_partido_has_nom_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Partido"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_partido": {
+			          "Target": {
+			            "Entity": "dim_partido"
+			          }
+			        },
+			        "dim_partido.nom_partido": {
+			          "Target": {
+			            "Entity": "dim_partido.nom_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_partido"
+			            },
+			            "Object": {
+			              "Role": "dim_partido.nom_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_partidos_have_nom_partidos"
+			        }
+			      ]
+			    },
+			    "dim_partido_has_cod_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Partido"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_partido": {
+			          "Target": {
+			            "Entity": "dim_partido"
+			          }
+			        },
+			        "dim_partido.cod_partido": {
+			          "Target": {
+			            "Entity": "dim_partido.cod_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_partido"
+			            },
+			            "Object": {
+			              "Role": "dim_partido.cod_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_partidos_have_cod_partidos"
+			        }
+			      ]
+			    },
+			    "dim_departamento_has_votacioenssenado_2022_departamentos_con_presencia": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Departamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_departamento": {
+			          "Target": {
+			            "Entity": "dim_departamento"
+			          }
+			        },
+			        "votacioenssenado_2022.departamentos_con_presencia": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.departamentos_con_presencia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_departamento"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.departamentos_con_presencia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_departamentos_have_departamentos_con_presencia"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_promedio_por_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_promedio_por_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_promedio_por_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_promedio_por_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_promedio_por_candidato"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_porcentaje_votos_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.porcentaje_votos_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.porcentaje_votos_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.porcentaje_votos_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_porcentaje_votos_candidato"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_ranking_partidos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.ranking_partidos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.ranking_partidos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.ranking_partidos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_ranking_partidos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_partido": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_partido"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_numero_partidos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.numero_partidos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.numero_partidos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.numero_partidos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_numero_partidos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_numero_candidatos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.numero_candidatos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.numero_candidatos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.numero_candidatos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_numero_candidatos"
+			        }
+			      ]
+			    },
+			    "dim_departamento_has_longitud": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Departamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_departamento": {
+			          "Target": {
+			            "Entity": "dim_departamento"
+			          }
+			        },
+			        "dim_departamento.longitud": {
+			          "Target": {
+			            "Entity": "dim_departamento.longitud"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_departamento"
+			            },
+			            "Object": {
+			              "Role": "dim_departamento.longitud"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_departamentos_have_longituds"
+			        }
+			      ]
+			    },
+			    "dim_departamento_has_latitud": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Departamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_departamento": {
+			          "Target": {
+			            "Entity": "dim_departamento"
+			          }
+			        },
+			        "dim_departamento.latitud": {
+			          "Target": {
+			            "Entity": "dim_departamento.latitud"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_departamento"
+			            },
+			            "Object": {
+			              "Role": "dim_departamento.latitud"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_departamentos_have_latituds"
+			        }
+			      ]
+			    },
+			    "dim_departamento_has_nomdepto": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Departamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_departamento": {
+			          "Target": {
+			            "Entity": "dim_departamento"
+			          }
+			        },
+			        "dim_departamento.nomdepto": {
+			          "Target": {
+			            "Entity": "dim_departamento.nomdepto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_departamento"
+			            },
+			            "Object": {
+			              "Role": "dim_departamento.nomdepto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_departamentos_have_nomdeptos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_porcentaje_votos_válidos_sobre_total": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.porcentaje_votos_válidos_sobre_total": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.porcentaje_votos_válidos_sobre_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.porcentaje_votos_válidos_sobre_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_porcentaje_votos_válidos_sobre_total"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_porcentaje_votos_exterior": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.porcentaje_votos_exterior": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.porcentaje_votos_exterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.porcentaje_votos_exterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_porcentaje_votos_exterior"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_participacion_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.participacion_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.participacion_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.participacion_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_participacion_candidato"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_porcentaje_votos_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.porcentaje_votos_partido": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.porcentaje_votos_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.porcentaje_votos_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_porcentaje_votos_partido"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_porcentaje_votos_departamento": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.porcentaje_votos_departamento": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.porcentaje_votos_departamento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.porcentaje_votos_departamento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_porcentaje_votos_departamento"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_nacional": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_nacional": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_nacional"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_nacional"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_nacional"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_ranking_candidatos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.ranking_candidatos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.ranking_candidatos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.ranking_candidatos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_ranking_candidatos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_total_votos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.total_votos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.total_votos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.total_votos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_total_votos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_exterior": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_exterior": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_exterior"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_exterior"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_exterior"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_candidato"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_validos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_validos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_validos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_validos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_validos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_blanco": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_blanco": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_blanco"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_blanco"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_blanco"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_no_marcados": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_no_marcados": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_no_marcados"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_no_marcados"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_no_marcados"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_votos_nulos": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.votos_nulos": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.votos_nulos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.votos_nulos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos_nulos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_id": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.id": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.id"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_ids"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Name": {
+			              "Role": "votacioenssenado_2022.id"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ids_are_names_IDs_of_votacioenssenado_2022"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_voto": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.voto": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.voto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.voto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_votos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_nom_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.nom_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.nom_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.nom_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_nom_candidatos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_cod_candidato": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.cod_candidato": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.cod_candidato"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.cod_candidato"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_cod_candidatos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_nom_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.nom_partido": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.nom_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.nom_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_nom_partidos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_nom_circunscripcion": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.nom_circunscripcion": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.nom_circunscripcion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.nom_circunscripcion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_nom_circunscripcions"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_nommunicipio": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "votacioenssenado_2022.nommunicipio": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022.nommunicipio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022.nommunicipio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_nommunicipios"
+			        }
+			      ]
+			    },
+			    "dim_departamento_in_nomdepto": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Departamento"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_departamento": {
+			          "Target": {
+			            "Entity": "dim_departamento"
+			          }
+			        },
+			        "dim_departamento.nomdepto": {
+			          "Target": {
+			            "Entity": "dim_departamento.nomdepto"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_departamento.nomdepto"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_departamento"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_departamento.nomdepto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_departamentos_are_in_nomdeptos"
+			        }
+			      ]
+			    },
+			    "votacioenssenado_2022_has_dim_partido": {
+			      "Binding": {
+			        "ConceptualEntity": "votacioenssenado2022"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "votacioenssenado_2022": {
+			          "Target": {
+			            "Entity": "votacioenssenado_2022"
+			          }
+			        },
+			        "dim_partido": {
+			          "Target": {
+			            "Entity": "dim_partido"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "votacioenssenado_2022"
+			            },
+			            "Object": {
+			              "Role": "dim_partido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "votacioenssenado_2022_have_dim_partidos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_partido"
+			            },
+			            "Object": {
+			              "Role": "votacioenssenado_2022"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_partidos_have_votacioenssenado_2022"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

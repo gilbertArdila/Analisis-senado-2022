@@ -1,0 +1,728 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.0.0/schema.json",
+  "displayName": "Abrir menú candidatos",
+  "name": "bfbdc43170de2809a9cd",
+  "options": {
+    "targetVisualNames": [
+      "11a76ead76c582248a93"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "77a39060bae3d054c89b",
+    "sections": {
+      "77a39060bae3d054c89b": {
+        "visualContainers": {
+          "057728547491ec0e9d60": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "8d7186ffc1001bd52171": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "36d31b8948e9b65bc400": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "c1784d33086093434796": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "cbfdbfb04b221b7ed027": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "4e4f09176cdc4633c347": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "0409fa31c0030d057087": {
+            "singleVisual": {
+              "visualType": "shape",
+              "objects": {},
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "960edb9826a741001d93": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "objects": {}
+            }
+          },
+          "15f8da94cdacbad5b021": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "c42c1536988f8dc0d307",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "0710284dc33e513b0bda": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "05e68c34f9bce89d63ad",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Participacion_candidato_en_partido"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "89fed6517450898e96a3": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "144d4428404ef202fba1",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Ranking_candidatos"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "0ff04e94a036dfeade06": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "dbd0f730949305663cca",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_exterior_partido"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "cebc2b2dd03270ec216e": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "94686c25686dfa9642b3",
+                  "type": "Advanced",
+                  "expression": {
+                    "Aggregation": {
+                      "Expression": {
+                        "Column": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "votacioenssenado2022"
+                            }
+                          },
+                          "Property": "nom_partido"
+                        }
+                      },
+                      "Function": 3
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "8d20753857b9711836cc": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "0060b77bb4be3d125271",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Departamentos_con_presencia_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "ef07aa81d28bd4d8a9d2": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "98ffa1394ee4de7fe683",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Partido"
+                        }
+                      },
+                      "Property": "nom_partido"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "d",
+                                "Entity": "Dim_Partido",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "d"
+                                            }
+                                          },
+                                          "Property": "nom_partido"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "'COALICIÓN MIRA -  COLOMBIA JUSTA LIBRES'"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Partido"
+                        }
+                      },
+                      "Property": "nom_partido"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "83c96a853f975f84e380": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "35181d27e407851c2a38",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "nom_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "v",
+                                "Entity": "votacioenssenado2022",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "v"
+                                            }
+                                          },
+                                          "Property": "nom_candidato"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "'ANA PAOLA AGUDELO GARCIA'"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "nom_candidato"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "a3887f8d02710e4a8c6e": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "9b5d86e2aa65f26dc102",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Departamento"
+                        }
+                      },
+                      "Property": "nomdepto"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Departamento"
+                        }
+                      },
+                      "Property": "nomdepto"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "11a76ead76c582248a93": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "6a3bb514f51938db71c7",
+                  "type": "TopN",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Departamento"
+                        }
+                      },
+                      "Property": "nomdepto"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "bb0cca297207eb9a7963",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredBarChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_candidato"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Dim_Departamento"
+                        }
+                      },
+                      "Property": "nomdepto"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "7167195d76a0d8a5fb48": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "84e7742a0deb6c339d82",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9ca1b6e1195c88448321",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "nom_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "59f9e3e446f36957cb11",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_promedio_partido"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "clusteredColumnChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "nom_candidato"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "3a84213141e75e393af2": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "38ff0df87364b287e65f",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_nacional"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "9a6483d964e24d225741",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Votos_exterior"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "pieChart",
+              "objects": {}
+            }
+          },
+          "b225c42557c8d0ac2f2b": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "b6ad72ff1482e901c99f",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "votacioenssenado2022"
+                        }
+                      },
+                      "Property": "Insight_candidato"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "8b5e3ca7ce9db838d942": {
+            "isHidden": false
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "false"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

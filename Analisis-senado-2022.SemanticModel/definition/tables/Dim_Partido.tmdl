@@ -1,0 +1,39 @@
+table Dim_Partido
+	lineageTag: 50245f6f-3f80-447c-bc86-2b7fb7a6cc23
+
+	column cod_partido
+		formatString: 0
+		lineageTag: 6b5a0e6a-d360-4201-9572-35095b626587
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [cod_partido]
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_partido
+		lineageTag: e400a8c2-4e89-44d5-8ce0-496d66ba4222
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nom_partido]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Partido = calculated
+		mode: import
+		source = ```
+				
+				FILTER (
+				    DISTINCT (
+				        SELECTCOLUMNS (
+				            votacioenssenado2022,
+				            "cod_partido", votacioenssenado2022[cod_partido],
+				            "nom_partido", votacioenssenado2022[nom_partido]
+				        )
+				    ),
+				    [nom_partido] <> "N"
+				)
+				
+				```
+
+	annotation PBI_Id = 0167f303d5bb4f17a5ef7c36cac58745
+

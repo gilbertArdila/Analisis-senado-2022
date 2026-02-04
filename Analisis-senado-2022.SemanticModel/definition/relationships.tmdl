@@ -1,0 +1,8 @@
+relationship AutoDetected_132534ca-a516-4cf3-9fda-8b9fa0d919cd
+	fromColumn: votacioenssenado2022.nomdepto
+	toColumn: Dim_Departamento.nomdepto
+
+relationship 09dbe6cf-a12c-1e03-e809-7215630fd78f
+	fromColumn: votacioenssenado2022.cod_partido
+	toColumn: Dim_Partido.cod_partido
+

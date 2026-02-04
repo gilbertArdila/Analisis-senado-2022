@@ -1,0 +1,440 @@
+table votacioenssenado2022
+	lineageTag: 23c5871b-0fbe-405a-853f-d038e6f3bd4f
+
+	measure Votos_nulos = CALCULATE( SUM(votacioenssenado2022[votos]), votacioenssenado2022[cod_candidato] = 997)
+		formatString: #,0
+		lineageTag: 8db86ee8-d38a-4f58-9f0b-0180b86e4e6e
+
+	measure Votos_no_marcados = ```
+			CALCULATE( SUM(votacioenssenado2022[votos]), votacioenssenado2022[cod_candidato] =996)
+			
+			```
+		formatString: #,0
+		lineageTag: 85a53cfe-178e-495f-8371-24de99ae8585
+
+	measure Votos_blanco = CALCULATE( SUM(votacioenssenado2022[votos]), votacioenssenado2022[cod_candidato] = 998)
+		formatString: #,0
+		lineageTag: a2dde131-368e-4d4c-8699-4224f038ab51
+
+	measure Votos_validos = ```
+			CALCULATE( SUM(votacioenssenado2022[votos]), 
+			NOT votacioenssenado2022[cod_candidato] IN {996, 997, 998}
+			)
+			```
+		formatString: #,0
+		lineageTag: 3ff61745-08fa-4c08-87fd-02790840847a
+
+	measure Votos_candidato = ```
+			
+			CALCULATE(
+			    SUM(votacioenssenado2022[votos]),
+			    votacioenssenado2022[cod_candidato] >0,
+			    NOT votacioenssenado2022[cod_candidato] IN {996, 997, 998}
+			)
+			
+			```
+		formatString: #,0
+		lineageTag: 52d947ab-ad99-4802-b120-77bf1dc96a76
+
+	measure Votos_exterior =
+			CALCULATE(
+			    SUM(votacioenssenado2022[votos]),
+			    votacioenssenado2022[nomdepto] = "Consulados"
+			)
+		formatString: #,0
+		lineageTag: b308027e-e777-4ba0-b9e9-5f049cee7fa4
+
+	measure Total_votos = SUM(votacioenssenado2022[votos])
+		lineageTag: a0578659-f9b9-4180-bc21-8945c9d0f312
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Ranking_candidatos = ```
+			
+			RANKX(
+			    
+			        ALL(votacioenssenado2022[nom_candidato]),
+			        [Votos_candidato],
+			        ,
+			        DESC,
+			        DENSE
+			        
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 585ab56d-a59d-409b-81ae-920f04ca2294
+
+	measure Votos_nacional = [Total_votos] - votacioenssenado2022[Votos_exterior]
+		formatString: 0
+		lineageTag: e236c827-b75f-48f1-8011-a410f5c9aa30
+
+	measure Porcentaje_votos_departamento = ```
+			
+			VAR TotalDepto =
+			    [Votos_validos]
+			VAR TotalNacional =
+			    CALCULATE(
+			        [Votos_validos],
+			        ALL(votacioenssenado2022)
+			    )
+			RETURN
+			DIVIDE(TotalDepto, TotalNacional)
+			
+			
+			
+			
+			```
+		formatString: #,0.00\ %;-#,0.00\ %;#,0.00\ %
+		lineageTag: be5a2115-f06e-48f0-9573-192070767a59
+
+	measure Porcentaje_votos_partido = DIVIDE( votacioenssenado2022[Votos_validos], CALCULATE([Votos_validos], ALL(votacioenssenado2022)))
+		formatString: 0.000\ %;-0.000\ %;0.000\ %
+		lineageTag: 0a37a77d-980a-4ef8-8243-443e7b89876a
+
+	measure Porcentaje_votos_exterior = ```
+			
+			DIVIDE(
+			    votacioenssenado2022[Votos_exterior], [Total_votos]
+			)
+			
+			```
+		lineageTag: 3ac35913-f986-4aa4-8fa9-051fb63d06f2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Porcentaje_votos_válidos_sobre_total = DIVIDE( [Votos_validos], [Total_votos])
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 52123025-d940-4034-9feb-da81d439f8ae
+
+	measure Numero_candidatos =
+			CALCULATE(
+			    DISTINCTCOUNT(votacioenssenado2022[nom_candidato]),
+			    NOT votacioenssenado2022[cod_candidato] in {996,997,998,0})
+		formatString: 0
+		lineageTag: 1814e4f2-2d2f-4df8-9821-e0d397a54966
+
+	measure Numero_partidos =
+			CALCULATE(
+			    DISTINCTCOUNT(votacioenssenado2022[nom_partido]),
+			    NOT votacioenssenado2022[cod_partido] in {0})
+		formatString: 0
+		lineageTag: 4516f387-a5bd-4cca-a564-b6a81d7ded86
+
+	measure Votos_partido =
+			CALCULATE(
+			    SUM(votacioenssenado2022[votos]),
+			    votacioenssenado2022[cod_candidato] = 0,
+			    NOT votacioenssenado2022[cod_candidato] IN {996, 997, 998}
+			)
+		formatString: #,0
+		lineageTag: 629c18dd-2bd9-4924-9981-83b70ca2aaa2
+
+	measure Ranking_partidos = ```
+			
+			RANKX(
+			    
+			        ALL(votacioenssenado2022[nom_partido]),
+			        [Votos_partido],
+			        ,
+			        DESC,
+			        DENSE
+			        
+			)
+			```
+		formatString: 0
+		lineageTag: 9e592f35-e582-4284-b3b4-97139cc5f58f
+
+	measure Porcentaje_votos_candidato = ```
+			
+			DIVIDE( 
+			    votacioenssenado2022[Votos_candidato], 
+			CALCULATE([Votos_validos], ALL(votacioenssenado2022[nom_candidato])
+			))
+			```
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 1e93d520-a07b-4df0-b6ab-3ca43abf2c9c
+
+	measure Votos_promedio_por_candidato = ```
+			
+			DIVIDE(
+			    [Votos_validos],
+			    [Numero_candidatos]
+			)
+			
+			```
+		lineageTag: 5406d70b-b4a0-4466-b142-55b73dc41f41
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Departamentos_con_presencia = ```
+			
+			CALCULATE(DISTINCTCOUNT(Dim_Departamento[nomdepto]),
+			Dim_Departamento[nomdepto] <> "BOGOTA D.C."
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 06160b33-7aa0-4e3f-9d6e-22638a31d683
+
+	measure Participacion_nacional_partido = ```
+			
+			VAR VotosPartido =
+			    [Votos_validos]
+			VAR TotalNacional =
+			    CALCULATE(
+			        [Votos_validos],
+			        ALL(votacioenssenado2022)
+			    )
+			RETURN
+			DIVIDE(VotosPartido, TotalNacional)
+			
+			```
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 4d0fa422-81ac-4e21-bd8f-6ee351c26931
+
+	measure Departamentos_con_presencia_candidato = ```
+			
+			CALCULATE(
+			    DISTINCTCOUNT(votacioenssenado2022[nomdepto]),
+			    votacioenssenado2022[votos] > 0,
+			    NOT votacioenssenado2022[nomdepto] IN {
+			        "BOGOTA D.C.",
+			        "Consulados"
+			    },
+			    NOT ISBLANK(votacioenssenado2022[nomdepto])
+			)
+			
+			
+			```
+		formatString: 0
+		lineageTag: f5ea2d8a-646e-41d5-bfa4-556fe2efd0d8
+
+	measure Votos_exterior_partido =
+			CALCULATE(
+			    SUM(votacioenssenado2022[votos]),
+			    votacioenssenado2022[nomdepto] = "Consulados",
+			    ALL(Dim_Departamento[nomdepto])
+			)
+		formatString: 0
+		lineageTag: d48312a9-57de-406f-9756-d948ce32f828
+
+	measure Votos_promedio_partido = ```
+			
+			VAR TotalVotosPartido =
+			    CALCULATE(
+			        [Votos_validos],
+			        REMOVEFILTERS(votacioenssenado2022[nom_candidato])
+			    )
+			VAR TotalCandidatosPartido =
+			    CALCULATE(
+			        [Numero_candidatos],
+			        REMOVEFILTERS(votacioenssenado2022[nom_candidato])
+			    )
+			RETURN
+			DIVIDE(TotalVotosPartido, TotalCandidatosPartido)
+			
+			
+			```
+		formatString: #,0
+		lineageTag: 4f96a5f2-1429-4057-9b61-d606b5f92328
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure Participacion_candidato_en_partido = ```
+			
+			DIVIDE(
+			    [Votos_candidato_partido],
+			    [Votos_total_partido_candidato]
+			)
+			
+			```
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: ce5c7f3c-4612-4bdd-b1da-37d922d6c29e
+
+	measure Votos_total_partido_candidato = ```
+			
+			CALCULATE(
+			    SUM(votacioenssenado2022[votos]),
+			    REMOVEFILTERS(votacioenssenado2022[nom_candidato]),
+			    REMOVEFILTERS(votacioenssenado2022[cod_candidato]),
+			    NOT votacioenssenado2022[cod_candidato] IN {996,997,998}
+			)
+			
+			
+			```
+		formatString: 0
+		lineageTag: d95448dd-3918-4145-9c56-aaec54535eaf
+
+	measure Votos_candidato_partido = ```
+			
+			CALCULATE(
+			    SUM(votacioenssenado2022[votos]),
+			    NOT votacioenssenado2022[cod_candidato] IN {996,997,998}
+			)
+			
+			```
+		formatString: 0
+		lineageTag: c74ca359-8b0b-4be6-bc92-e1e363156198
+
+	measure Departamento_lider_candidato = ```
+			
+			VAR TablaDeptos =
+			    SUMMARIZE(
+			        votacioenssenado2022,
+			        votacioenssenado2022[nomdepto],
+			        "VotosDepto", SUM(votacioenssenado2022[votos])
+			    )
+			VAR TopDepto =
+			    TOPN(1, TablaDeptos, [VotosDepto], DESC)
+			RETURN
+			MAXX(TopDepto, votacioenssenado2022[nomdepto])
+			
+			```
+		lineageTag: 57a129f0-cfce-4017-bb8b-7432ceb56607
+
+	measure Insight_candidato = ```
+			
+			VAR NombreCandidato =
+			    SELECTEDVALUE(votacioenssenado2022[nom_candidato])
+			VAR Partido =
+			    SELECTEDVALUE(votacioenssenado2022[nom_partido])
+			VAR ParticipacionPartido =
+			    FORMAT([Participacion_candidato_en_partido], "0.0%")
+			VAR ParticipacionExterior =
+			    FORMAT(
+			        DIVIDE([Votos_exterior], [Votos_candidato_partido]),
+			        "0.0%"
+			    )
+			VAR DeptoLider =
+			    [Departamento_lider_candidato]
+			RETURN
+			"El candidato " & NombreCandidato &
+			" pertenece al partido " & Partido &
+			", concentra el " & ParticipacionPartido &
+			" de los votos de su colectividad y obtiene su mayor fortaleza electoral en " &
+			DeptoLider &
+			", con una participación exterior del " & ParticipacionExterior & "."
+			
+			```
+		lineageTag: 42859615-1da6-4441-8bbb-9d451ed549b5
+
+	measure Votos_validos_nacionales =
+			CALCULATE( [Votos_validos],
+			
+			ALL(votacioenssenado2022)
+			)
+		formatString: 0
+		lineageTag: 9a569127-56a1-495d-8f88-c2ece21bfb36
+
+	measure Umbral_3_porciento = [Votos_validos_nacionales] * 0.03
+		lineageTag: 8a91ae6a-35d5-44dd-84a0-c6f6659e6808
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Votos_partido_nacional =
+			CALCULATE(
+			    [Votos_validos],
+			    ALL(Dim_Departamento[nomdepto]),
+			    ALL(votacioenssenado2022[nommunicipio])
+			)
+		formatString: 0
+		lineageTag: a80c9198-f4c2-45d9-9511-add235b080e0
+
+	measure Supero_umbral = IF( [Votos_partido_nacional] >= [Umbral_3_porciento], "Sí","No")
+		lineageTag: 3f894ba8-a0f3-463d-92df-270e49933380
+
+	column nomdepto
+		dataType: string
+		lineageTag: 0f97166a-0f31-4288-ab6e-c5db7bb94ebb
+		summarizeBy: none
+		sourceColumn: nomdepto
+
+		annotation SummarizationSetBy = Automatic
+
+	column nommunicipio
+		dataType: string
+		lineageTag: d846a639-e3b8-41a2-a754-fcadc793699a
+		summarizeBy: none
+		sourceColumn: nommunicipio
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_circunscripcion
+		dataType: string
+		lineageTag: b2764a3c-bf70-4e0b-aede-da64154aa87e
+		summarizeBy: none
+		sourceColumn: nom_circunscripcion
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_partido
+		dataType: int64
+		formatString: 0
+		lineageTag: 962ffd55-9dbd-40ef-8ad3-386376cadb2e
+		summarizeBy: none
+		sourceColumn: cod_partido
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_partido
+		dataType: string
+		lineageTag: a41f5564-fe85-4dba-9e61-a77b753c4fd9
+		summarizeBy: none
+		sourceColumn: nom_partido
+
+		annotation SummarizationSetBy = Automatic
+
+	column cod_candidato
+		dataType: int64
+		formatString: 0
+		lineageTag: 84593df5-c903-40f2-aebc-d9d58c2e0ff8
+		summarizeBy: sum
+		sourceColumn: cod_candidato
+
+		annotation SummarizationSetBy = Automatic
+
+	column nom_candidato
+		dataType: string
+		lineageTag: 70e7b890-4ad6-4e07-9867-4b946ba9c9cf
+		summarizeBy: none
+		sourceColumn: nom_candidato
+
+		annotation SummarizationSetBy = Automatic
+
+	column votos
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f4bffb7-6ce4-4ce7-a5b9-0a45e02e9a2c
+		summarizeBy: sum
+		sourceColumn: votos
+
+		annotation SummarizationSetBy = Automatic
+
+	column id
+		dataType: int64
+		formatString: 0
+		lineageTag: 447e69ee-059f-4fce-9f2c-7ac344c55f10
+		summarizeBy: sum
+		sourceColumn: id
+
+		annotation SummarizationSetBy = Automatic
+
+	partition votacioenssenado2022 = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\G_Ardila\OneDrive\Desktop\MIRA\votacioenssenado2022.csv"),[Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"cod_depto", Int64.Type}, {"nomdepto", type text}, {"cod_mun", Int64.Type}, {"nommunicipio", type text}, {"cod_zona", Int64.Type}, {"cod_puesto", Int64.Type}, {"num_mesa", Int64.Type}, {"cod_corporacion", Int64.Type}, {"nom_corporacion", type text}, {"cod_circunscripcion", Int64.Type}, {"nom_circunscripcion", type text}, {"cod_partido", Int64.Type}, {"nom_partido", type text}, {"cod_candidato", Int64.Type}, {"nom_candidato", type text}, {"votos", Int64.Type}, {"id", Int64.Type}}),
+				    #"Columnas quitadas" = Table.RemoveColumns(#"Tipo cambiado",{"cod_depto", "cod_mun", "cod_zona", "cod_puesto", "num_mesa", "cod_corporacion", "nom_corporacion", "cod_circunscripcion"}),
+				    #"Valor reemplazado" = Table.ReplaceValue(#"Columnas quitadas","NARI?O","NARIÑO",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado1" = Table.ReplaceValue(#"Valor reemplazado","NORTE DE SAN","NORTE DE SANTANDER",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Filas filtradas" = Table.SelectRows(#"Valor reemplazado1", each true)
+				in
+				    #"Filas filtradas"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

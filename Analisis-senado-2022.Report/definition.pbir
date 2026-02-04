@@ -1,0 +1,8 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../Analisis-senado-2022.SemanticModel"
+    }
+  }
+}

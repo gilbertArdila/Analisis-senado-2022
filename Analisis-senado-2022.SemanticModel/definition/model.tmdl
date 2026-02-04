@@ -1,0 +1,25 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CO
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+/// Errores en las consultas cargadas en 14/01/2026 6:06:11 p. m..
+queryGroup 'Errores en las consultas: 14/01/2026 6:06:11 p  m'
+
+	annotation PBI_QueryGroupOrder = 0
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["votacioenssenado2022","Errores en votacioenssenado2022","Dim_Departamento"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table votacioenssenado2022
+ref table Dim_Departamento
+ref table Dim_Partido
+
+ref cultureInfo es-ES
+

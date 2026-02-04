@@ -1,0 +1,69 @@
+table Dim_Departamento
+	lineageTag: d619e15e-cb1b-4929-8d3b-997f105ed69d
+
+	column nomdepto
+		dataType: string
+		lineageTag: f445891b-1db4-4a2b-84f8-7e200b3df242
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: nomdepto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitud
+		dataType: double
+		lineageTag: 6043abc5-a381-4f8e-9cc6-dbfc433064ee
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Latitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Longitud
+		dataType: double
+		lineageTag: 19077820-59cd-4301-953d-1df695891f95
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Longitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Dim_Departamento = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("bVPLbttADPwVw+eUWHLfx40kOCpkKZElA2mQj/GxBx+KfJJ+rNxdyi3Q3gTNkBwOZz8+jumcfkxjuhyfjt8QjKGYvzyC9WSOn0/MGJd+elv7xIADYkphWLABqTLmtDYZ9qCiUgVW4B36Ci/DduMmzcQIKogu2MIx4APqwnmeTtOy3Q4tNMAYI4hKSMoTCmnY7tc01zY6CsOC8dEI4z01241/809r6hgN2pEqeJOGtuxquavS+yKog8Bva7eUegXBxSj1wWAUwiWNae5KB2/DP2Y14gSBV7bKcxDIyfjusqs3TqN0J6urj83L1GxfpTdZCo9qK9Xb19xOz7l94OFq3z4ElOHr2PYjX3QuGgy48MdEIxpOa+rH7V5F2mBNJrgAlozfCde+7khcpuuOBFpjPcPL2g9Srm3cPSRfy4d04A7f+zlTEEFbE6SDJWUL55xObRq6MVUvyDxkYoxV5rlbMsrueFJilAoyg0/Qb79KnIBQu4J7oCAKx2leukPbHfhaSxrbbi7hjGy6SAkx1JO/rst6Tu9TObn5zz6c/LHd7lMx1LhH5pzz1fW556PmXBUG32KPleN5hcEqDqxi3n7m6GG2nb1mUkCOiXqQ/pKKVA/DWyPGKvWyNuUqEbSq9TxER1/RZRr6c9WgIlmBMT+CDF/TMGRLhsMeUY61UlFC5ow8xGtaX0UnKGf3xxxz3AreNy9JdjWka3oiW59lfP4G", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [nomdepto = _t, Latitud = _t, Longitud = _t]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Origen,{{"nomdepto", type text}, {"Latitud", Int64.Type}, {"Longitud", Int64.Type}}),
+				    #"Tipo cambiado con configuración regional" = Table.TransformColumnTypes(#"Tipo cambiado", {{"Latitud", type number}}, "en-US"),
+				    #"Tipo cambiado con configuración regional1" = Table.TransformColumnTypes(#"Tipo cambiado con configuración regional", {{"Longitud", type number}}, "en-US"),
+				    #"Personalizada agregada" = Table.AddColumn(#"Tipo cambiado con configuración regional1", "Latutud2", each [Latitud] / 10000),
+				    #"Personalizada agregada1" = Table.AddColumn(#"Personalizada agregada", "Longitud2", each [Longitud] / 10000),
+				    #"Columnas quitadas" = Table.RemoveColumns(#"Personalizada agregada1",{"Longitud", "Latitud"}),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Columnas quitadas",{{"Latutud2", "Latutud"}, {"Longitud2", "Longitud"}}),
+				    #"Tipo cambiado1" = Table.TransformColumnTypes(#"Columnas con nombre cambiado",{{"Latutud", type number}, {"Longitud", type number}}),
+				    #"Tipo cambiado con configuración regional2" = Table.TransformColumnTypes(#"Tipo cambiado1", {{"Latutud", type number}}, "en-US"),
+				    #"Tipo cambiado con configuración regional3" = Table.TransformColumnTypes(#"Tipo cambiado con configuración regional2", {{"Longitud", type number}}, "en-US"),
+				    #"Columnas con nombre cambiado1" = Table.RenameColumns(#"Tipo cambiado con configuración regional3",{{"Latutud", "Latitud"}}),
+				    #"Valor reemplazado" = Table.ReplaceValue(#"Columnas con nombre cambiado1","ATLÁNTICO","ATLANTICO",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado1" = Table.ReplaceValue(#"Valor reemplazado","BOGOTÁ D.C.","BOGOTA D.C.",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado2" = Table.ReplaceValue(#"Valor reemplazado1","BOLÍVAR","BOLIVAR",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado3" = Table.ReplaceValue(#"Valor reemplazado2","BOYACÁ","BOYACA",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado4" = Table.ReplaceValue(#"Valor reemplazado3","CAQUETÁ","CAQUETA",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado5" = Table.ReplaceValue(#"Valor reemplazado4","CHOCÓ","CHOCO",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado6" = Table.ReplaceValue(#"Valor reemplazado5","CÓRDOBA","CORDOBA",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado7" = Table.ReplaceValue(#"Valor reemplazado6","GUAINÍA","GUAINIA",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado8" = Table.ReplaceValue(#"Valor reemplazado7","QUINDÍO","QUINDIO",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado9" = Table.ReplaceValue(#"Valor reemplazado8","SAN ANDRÉS","SAN ANDRES",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado10" = Table.ReplaceValue(#"Valor reemplazado9","VAUPÉS","VAUPES",Replacer.ReplaceText,{"nomdepto"}),
+				    #"Valor reemplazado11" = Table.ReplaceValue(#"Valor reemplazado10","VALLE DEL CAUCA","VALLE",Replacer.ReplaceText,{"nomdepto"})
+				in
+				    #"Valor reemplazado11"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
