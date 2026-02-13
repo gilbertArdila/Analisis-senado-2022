@@ -43,5 +43,17 @@
         }
       }
     ]
-  }
+  },
+  "visualInteractions": [
+    {
+      "source": "544711668a71e30368b6",
+      "target": "92a2bc628740c9d5595c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b3162f02a7ada6223abd",
+      "target": "92a2bc628740c9d5595c",
+      "type": "NoFilter"
+    }
+  ]
 }
